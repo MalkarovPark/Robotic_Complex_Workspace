@@ -219,7 +219,7 @@ public enum ViewMode: String, Equatable, CaseIterable
 {
     case scene = "Scene"
     case gallery = "Gallery"
-    #if os(iOS) || os(visionOS)
+    #if /*os(iOS) ||*/ os(visionOS)
     case immersive = "Immersive"
     #endif
     
@@ -229,7 +229,7 @@ public enum ViewMode: String, Equatable, CaseIterable
         {
         case .scene: "view.3d"
         case .gallery: "square.grid.2x2"
-            #if os(iOS) || os(visionOS)
+            #if /*os(iOS) ||*/ os(visionOS)
         case .immersive: "visionpro"
             #endif
         }
