@@ -9,6 +9,7 @@
     {
       "layers" : [
         {
+          "glass" : false,
           "image-name" : "icon_item.png",
           "name" : "icon_item",
           "position" : {
