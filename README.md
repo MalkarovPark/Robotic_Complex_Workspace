@@ -1,4 +1,4 @@
-![rcw_caption](https://github.com/user-attachments/assets/97b7a09b-1ecc-4511-9143-4cd89357d24e)
+![rcw_caption](https://github.com/user-attachments/assets/4b9b90be-c9e4-40dc-92b0-7e48a34ec484)
 
 # Robotic Complex Workspace
 
