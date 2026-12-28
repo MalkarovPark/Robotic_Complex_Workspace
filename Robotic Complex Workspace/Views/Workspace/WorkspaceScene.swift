@@ -78,7 +78,7 @@ struct WorkspaceSceneView: View
             }
             catch
             {
-                print("\(error)")
+                // print("\(error)")
                 return
             }
             
