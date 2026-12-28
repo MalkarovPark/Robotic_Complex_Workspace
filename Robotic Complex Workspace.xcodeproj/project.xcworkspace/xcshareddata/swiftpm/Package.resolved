@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/MalkarovPark/IndustrialKit",
       "state" : {
-        "revision" : "78c85124fcaf5977d902603cfe928a8d8de6e13b",
-        "version" : "26.1.0"
+        "branch" : "development",
+        "revision" : "78c85124fcaf5977d902603cfe928a8d8de6e13b"
       }
     }
   ],
